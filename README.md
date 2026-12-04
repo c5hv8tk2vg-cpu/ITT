@@ -1,5 +1,16 @@
 # Settlement Lens
 
+[Try the live demo](https://c5hv8tk2vg-cpu.github.io/ITT/review.html) · [Watch the 73-second demo](https://www.youtube.com/watch?v=92UNVukhRVk)
+
+## How CoinGecko API is used
+
+CoinGecko supplies mint-specific market data. The report shows a historical observation at or before the Solana block and a separate current observation. Neither quote decides whether the payment matches. Data by CoinGecko API.
+
+## How Solana is used
+
+The CLI reads finalized Solana RPC metadata and compares exact SPL token balance changes for the expected recipient, mint and amount. It is read-only and never connects a wallet.
+
+
 **Start here:** [download and unzip the complete reproducible source package](./Settlement-Lens-Contest.zip). The ZIP preserves the fixture and evidence folders used by the commands below. The visible Python source is also available individually.
 
 
