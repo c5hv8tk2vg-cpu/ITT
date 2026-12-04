@@ -1,5 +1,8 @@
 # Settlement Lens
 
+**Start here:** [download and unzip the complete reproducible source package](./Settlement-Lens-Contest.zip). The ZIP preserves the fixture and evidence folders used by the commands below. The visible Python source is also available individually.
+
+
 Start from one Solana transaction signature, not a wallet login. Settlement Lens is a small, read-only accounting research tool for analysts trying to turn a public transaction into reviewable evidence. It does not initiate transactions or handle private keys.
 
 ## Run now
@@ -56,10 +59,10 @@ Current (at report creation) and historical references are displayed separately.
 
 | Exact recipient, mint and amount | One base unit too high |
 | --- | --- |
-| ![Exact credit on Solana](docs/v2-01-exact-credit.png) | ![Expected amount mismatch](docs/v2-02-wrong-amount.png) |
+| ![Exact credit on Solana](v2-01-exact-credit.png) | ![Expected amount mismatch](v2-02-wrong-amount.png) |
 
 | Block-time and current observations | Local report viewer |
 | --- | --- |
-| ![Separate CoinGecko market reference timestamps](docs/v2-03-reference-clocks.png) | ![Offline report viewer](docs/v2-04-offline-viewer.png) |
+| ![Separate CoinGecko market reference timestamps](v2-03-reference-clocks.png) | ![Offline report viewer](v2-04-offline-viewer.png) |
  
 Built for Long Tail in December 2026. AI-assisted implementation and testing. Market data attribution: **Data by CoinGecko API**.
